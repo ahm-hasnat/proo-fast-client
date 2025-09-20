@@ -1,0 +1,81 @@
+import React from "react";
+import { MdArrowOutward } from "react-icons/md";
+import { NavLink } from "react-router";
+
+const Navbar = () => {
+  const navmenu = (
+    <>
+      <ul className="menu menu-horizontal px-1">
+        <li>
+          <NavLink to="/">Home</NavLink>
+        </li>
+        <li>
+          <NavLink to="/sendparcel">Send A Parcel</NavLink>
+        </li>
+        <li>
+          <NavLink to="/services">Services</NavLink>
+        </li>
+        <li>
+          <NavLink to="/coverage">Coverage</NavLink>
+        </li>
+        <li>
+          <NavLink to="/about">About Us</NavLink>
+        </li>
+        <li>
+          <NavLink to="/pricing">Pricing</NavLink>
+        </li>
+        <li>
+          <NavLink to="/rider">Be a Rider</NavLink>
+        </li>
+      </ul>
+    </>
+  );
+
+  return (
+    <div className="navbar bg-white shadow-sm max-w-6xl mx-auto py-1 px-4 rounded-xl">
+      <div className="navbar-start">
+        <div className="dropdown">
+          <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              className="h-5 w-5"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              {" "}
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                strokeWidth="2"
+                d="M4 6h16M4 12h8m-8 6h16"
+              />{" "}
+            </svg>
+          </div>
+          <ul
+            tabIndex={0}
+            className="menu menu-sm dropdown-content bg-base-100 rounded-box
+             z-1 mt-3 w-52 p-2 shadow"
+          >
+            {navmenu}
+          </ul>
+        </div>
+        <div className="flex items-end">
+           <img className="mb-1" src="/src/assets/logo.png" alt="ProFast Logo" />
+        <a className="font-extrabold text-2xl -ml-3">ProFast</a>
+        </div>
+       
+      </div>
+      <div className="navbar-center hidden lg:flex">
+        <ul className="menu menu-horizontal px-1">{navmenu}</ul>
+      </div>
+      <div className="navbar-end gap-x-2">
+        <NavLink to='/signin' className="btn">Sign In</NavLink>
+        <NavLink className="btn btn2">Be a Rider</NavLink>
+        <NavLink className="btn rounded-full text-xl px-2.5 py-0.5 btn1 secondary"><MdArrowOutward /></NavLink>
+      </div>
+    </div>
+  );
+};
+
+export default Navbar;

@@ -1,0 +1,74 @@
+@import "tailwindcss";
+@plugin "daisyui";
+@import url('https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
+
+body{
+    font-family: 'Urbanist', sans-serif;
+    background-color: #F5F5F5;
+}
+
+.primary{
+    color: #1E1E1E;
+}
+.btn1{
+    background-color: #1E1E1E;
+    color:#CAEB66;
+}
+
+.secondary{
+    color: #CAEB66;
+}
+.btn2{
+    background-color: #CAEB66;
+    color:#1E1E1E;
+}
+
+.btn:hover{
+    background-color: #1E1E1E;
+    color:#CAEB66;
+}
+
+/* Default slide (inactive) */
+.swiper-slide {
+  transform: scale(0.9) translateY(0);
+  filter: blur(2px);
+  opacity: 0.7;
+  transition: all 0.6s ease-in-out;
+}
+
+/* Active slide */
+.swiper-slide-active {
+  transform: scale(1);
+  filter: blur(0);
+  opacity: 1;
+  position: absolute;
+  top: 0px;
+}
+
+/* Pagination spacing */
+.swiper-pagination-custom .swiper-pagination-bullet {
+  margin: 0 3px !important; /* add spacing */
+  background-color: #9ca3af; /* gray for inactive */
+  opacity: 0.6;
+}
+
+.swiper-pagination-custom .swiper-pagination-bullet-active {
+  background-color: #284677; /* blue for active */
+  opacity: 1;
+}
+
+/* Navigation button colors */
+.swiper-button-prev-custom,
+.swiper-button-next-custom {
+  color: #0d1d38; /* Tailwind's blue-500 */
+  transition: color 0.3s;
+}
+
+.swiper-button-prev-custom:hover,
+.swiper-button-next-custom:hover {
+  color: #203d7b; /* darker blue-600 */
+}
+
+.custom-slide-width {
+  width: 320px !important;
+}
